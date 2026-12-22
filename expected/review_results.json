@@ -1,0 +1,18 @@
+{
+  "status": "PASS (offline checks only)",
+  "input_fixture_unchanged": true,
+  "bronze_items": 20,
+  "silver_books": 20,
+  "author_links": 24,
+  "category_links": 11,
+  "rejected": 0,
+  "duplicate_books": 0,
+  "mock_tests_passed": 5,
+  "python_syntax": "PASS",
+  "json_parse": "PASS",
+  "credential_patterns_detected": 0,
+  "diagram_ocr_files_scanned": 12,
+  "handbook_pages": 63,
+  "live_aws_validated": false,
+  "limitations": "Heuristic secret scan, not proof of absence. SQL and Spark reviewed, not executed in live AWS."
+}

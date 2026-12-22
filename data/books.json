@@ -1,0 +1,845 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 792,
+  "items": [
+    {
+      "id": "oYB0EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Mastering Python Programming in Hindi",
+        "authors": [
+          "S. Steven"
+        ],
+        "publisher": "Code Academy",
+        "pageCount": 103,
+        "language": "hi",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789349779075"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9349779072"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 89,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 89,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "WSTMDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Quick Revision of Python programming",
+        "subtitle": "Easy and Fast",
+        "authors": [
+          "Mahesh Sambhaji Jadhav"
+        ],
+        "publisher": "HighTechEasy Publishing",
+        "publishedDate": "2020-01-21",
+        "pageCount": 100,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 70.8,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 70.8,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "p74hzgEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming",
+        "subtitle": "2 Books in 1: Learning Python and Python Machine Learning. A Complete Overview for Beginners. How to Master Python Coding Basics and Effectively Learn Faster Computer Programming",
+        "authors": [
+          "Samuel Hack"
+        ],
+        "publishedDate": "2021-01-07",
+        "pageCount": 334,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1801146705"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781801146708"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "rAnezQEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming: The Ultimate Advanced Guide to Python Coding Language, Machine Learning, and Data Analysis, Become an Expert with Hand",
+        "authors": [
+          "John Russel"
+        ],
+        "publisher": "Python Programming",
+        "publishedDate": "2020-09-22",
+        "pageCount": 144,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1913922421"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781913922429"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "RsFSzQEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming",
+        "subtitle": "3 Books in 1 - Ultimate Beginner's, Intermediate & Advanced Guide to Learn Python Step by Step",
+        "authors": [
+          "Ryan Turner"
+        ],
+        "publisher": "Nelly B.L. International Consulting Limited",
+        "publishedDate": "2020-02-09",
+        "pageCount": 274,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1647710715"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781647710712"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "tVc_EAAAQBAJ",
+      "volumeInfo": {
+        "title": "An Introduction to Python Programming: A Practical Approach",
+        "subtitle": "Using Python to Solve Complex Problems with a Burst of Machine Learning (English Edition)",
+        "authors": [
+          "Dr. Krishna Kumar Mohbey",
+          "Dr. Brijesh Bakariya"
+        ],
+        "publisher": "BPB Publications",
+        "publishedDate": "2021-08-26",
+        "pageCount": 472,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789391392062"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9391392067"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 660.8,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 330.4,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "0-ywywEACAAJ",
+      "volumeInfo": {
+        "title": "Learn Python Programming",
+        "subtitle": "This Book Will Teach You about the Language, Data Analysis and Algorithms and Will Level Up Your Skills in Computer Programming to Become an Expert Pythonista",
+        "authors": [
+          "Michael Learn"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2019-10-27",
+        "pageCount": 202,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1703108876"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781703108873"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "xnt4xQEACAAJ",
+      "volumeInfo": {
+        "title": "The Best Python Programming Step-By-Step Beginners Guide",
+        "subtitle": "Easily Master Software Engineering with Machine Learning, Data Structures, Syntax, Django Object-Oriented Programming, and AI Application",
+        "authors": [
+          "Chris Williamson"
+        ],
+        "publisher": "Independently Published",
+        "publishedDate": "2019-05-03",
+        "pageCount": 176,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1096779803"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781096779803"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "LPOrDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Programming With Python",
+        "subtitle": "The Comprehensive Guide to Mastering Python Programming for Beginners",
+        "authors": [
+          "Vaibhav Gondaliya"
+        ],
+        "publisher": "Vaibhav Gondaliya",
+        "publishedDate": "2019-08-30",
+        "pageCount": 321,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 413,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 289.1,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "HjDECQAAQBAJ",
+      "volumeInfo": {
+        "title": "Introduction to Programming in Python",
+        "subtitle": "An Interdisciplinary Approach",
+        "authors": [
+          "Robert Sedgewick",
+          "Kevin Wayne",
+          "Robert Dondero"
+        ],
+        "publisher": "Addison-Wesley Professional",
+        "publishedDate": "2015-05-27",
+        "pageCount": 1487,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780134076522"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0134076524"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5736.72,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 5736.72,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "rNyyywEACAAJ",
+      "volumeInfo": {
+        "title": "Learn Python Programming",
+        "subtitle": "A Step-By-Step Guide about How to Program and Understand Python Programming, Practical Exercises to Apply Theory, Tips and Tricks to Learn Faster Computer Programming",
+        "authors": [
+          "Richard Moore"
+        ],
+        "publishedDate": "2019-10-07",
+        "pageCount": 110,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "169821555X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781698215556"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "-J_XywEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming",
+        "subtitle": "The Ultimate Crash Course for Learning Python Quickly, with Practical Examples and Coding Language Tricks for Beginners. Computer Programming for Data Science and Machine Learning",
+        "authors": [
+          "Daniel Howard"
+        ],
+        "publishedDate": "2019-11-10",
+        "pageCount": 162,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1707283028"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781707283026"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "JwDDAgAAQBAJ",
+      "volumeInfo": {
+        "title": "Python Programming : How to Code Python Fast In Just 24 Hours With 7 Simple Steps",
+        "authors": [
+          "Jason Scotts"
+        ],
+        "publisher": "Speedy Publishing LLC",
+        "publishedDate": "2013-11-02",
+        "pageCount": 40,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781630222468"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1630222461"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 399,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 279,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "NOHAzQEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming",
+        "subtitle": "The Complete Crash Course for Beginners to Mastering Python with Practical Applications to Data Analysis & Analytics, Machine Learning and Data Science Projects - 4 Books in 1",
+        "authors": [
+          "Andrew Park"
+        ],
+        "publishedDate": "2020-08-22",
+        "pageCount": 304,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798677571909"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "Inc1zgEACAAJ",
+      "volumeInfo": {
+        "title": "Coding",
+        "subtitle": "3 Books in 1: \"Python Coding and Programming + Linux for Beginners + Learn Python Programming\"",
+        "authors": [
+          "Michael Clark",
+          "Michael Learn"
+        ],
+        "publisher": "Mikcorp Limited",
+        "publishedDate": "2021-02-09",
+        "pageCount": 592,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1801828644"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781801828642"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "rclSDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Python for Beginners",
+        "subtitle": "An Introduction to Learn Python Programming with Tutorials and Hands-On Examples",
+        "authors": [
+          "Nathan Metzler"
+        ],
+        "publisher": "CRB Publishing",
+        "publishedDate": "2018-03-10",
+        "pageCount": 69,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788827589502"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8827589503"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 291.65,
+          "currencyCode": "INR"
+        },
+        "retailPrice": {
+          "amount": 204.16,
+          "currencyCode": "INR"
+        }
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "SoNozgEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming",
+        "subtitle": "4 Books in 1: Python Crash Course + Python Machine Learning + Python for Data Analysis+ Python Data Science",
+        "authors": [
+          "Steve Blair"
+        ],
+        "publisher": "Steve Blair",
+        "publishedDate": "2021-04-16",
+        "pageCount": 532,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1802535284"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781802535280"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "VDbizQEACAAJ",
+      "volumeInfo": {
+        "title": "An Introduction to Python and Computer Programming",
+        "authors": [
+          "Yue Zhang"
+        ],
+        "publishedDate": "2015",
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9812876103"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789812876102"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    },
+    {
+      "id": "aJQILlLxRmAC",
+      "volumeInfo": {
+        "title": "Python Programming",
+        "subtitle": "An Introduction to Computer Science",
+        "authors": [
+          "John M. Zelle"
+        ],
+        "publisher": "Franklin, Beedle & Associates, Inc.",
+        "publishedDate": "2004",
+        "pageCount": 533,
+        "language": "en",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 17,
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781887902991"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1887902996"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "PARTIAL",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        }
+      }
+    },
+    {
+      "id": "f9QvzQEACAAJ",
+      "volumeInfo": {
+        "title": "Python Programming Notebook for Computer Programmers & Developers, Python / Data Analysis / For Kids / Machine Learning / Finance",
+        "subtitle": "A Notebook for Python Software Developers",
+        "authors": [
+          "Enavfor Editing"
+        ],
+        "publishedDate": "2020-01-04",
+        "pageCount": 112,
+        "language": "en",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1655292218"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781655292217"
+          }
+        ]
+      },
+      "saleInfo": {
+        "country": "IN",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "viewability": "NO_PAGES",
+        "publicDomain": false,
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        }
+      }
+    }
+  ]
+}

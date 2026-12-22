@@ -1,0 +1,102 @@
+{
+  "api_totalItems": 792,
+  "bronze_items": 20,
+  "silver_books": 20,
+  "rejected": 0,
+  "exact_duplicates": 0,
+  "author_links": 24,
+  "category_links": 11,
+  "saleability": {
+    "FOR_SALE": 7,
+    "NOT_FOR_SALE": 13
+  },
+  "ebooks": 7,
+  "epub_books": 5,
+  "pdf_books": 7,
+  "average_pages": 319.32,
+  "languages": {
+    "hi": 1,
+    "en": 19
+  },
+  "publishers": {
+    "Code Academy": 1,
+    "HighTechEasy Publishing": 1,
+    "Unknown": 6,
+    "Python Programming": 1,
+    "Nelly B.L. International Consulting Limited": 1,
+    "BPB Publications": 1,
+    "Independently Published": 2,
+    "Vaibhav Gondaliya": 1,
+    "Addison-Wesley Professional": 1,
+    "Speedy Publishing LLC": 1,
+    "Mikcorp Limited": 1,
+    "CRB Publishing": 1,
+    "Steve Blair": 1,
+    "Franklin, Beedle & Associates, Inc.": 1
+  },
+  "authors": {
+    "Vaibhav Gondaliya": 1,
+    "Yue Zhang": 1,
+    "Enavfor Editing": 1,
+    "Dr. Brijesh Bakariya": 1,
+    "Ryan Turner": 1,
+    "John M. Zelle": 1,
+    "Jason Scotts": 1,
+    "Daniel Howard": 1,
+    "Mahesh Sambhaji Jadhav": 1,
+    "S. Steven": 1,
+    "Robert Sedgewick": 1,
+    "Michael Learn": 2,
+    "Chris Williamson": 1,
+    "Robert Dondero": 1,
+    "Richard Moore": 1,
+    "Michael Clark": 1,
+    "Samuel Hack": 1,
+    "Andrew Park": 1,
+    "John Russel": 1,
+    "Steve Blair": 1,
+    "Nathan Metzler": 1,
+    "Dr. Krishna Kumar Mohbey": 1,
+    "Kevin Wayne": 1
+  },
+  "years": {
+    "Unknown": 1,
+    "2020": 5,
+    "2021": 4,
+    "2019": 5,
+    "2015": 2,
+    "2013": 1,
+    "2018": 1,
+    "2004": 1
+  },
+  "categories": {
+    "Computers": 11,
+    "Unknown": 9
+  },
+  "INR": {
+    "priced_books": 7,
+    "average_price": 999.88,
+    "minimum_price": 70.8,
+    "maximum_price": 5736.72,
+    "discounted_books": 4,
+    "average_discount_percentage": 35.02
+  },
+  "missing": {
+    "publisher": 6,
+    "published_date": 1,
+    "page_count": 1,
+    "average_rating": 19,
+    "language": 0,
+    "retail_price": 13,
+    "isbn_13": 2
+  },
+  "missing_percentage": {
+    "publisher": 30.0,
+    "published_date": 5.0,
+    "page_count": 5.0,
+    "average_rating": 95.0,
+    "language": 0.0,
+    "retail_price": 65.0,
+    "isbn_13": 10.0
+  }
+}

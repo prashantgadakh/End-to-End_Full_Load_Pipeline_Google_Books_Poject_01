@@ -1,0 +1,4 @@
+{
+  "--BUCKET_NAME": "YOUR_BUCKET_NAME",
+  "--SILVER_DB": "google_books_silver_db"
+}

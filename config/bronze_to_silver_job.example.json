@@ -1,0 +1,4 @@
+{
+  "--BUCKET_NAME": "YOUR_BUCKET_NAME",
+  "--SOURCE_KEY": "bronze/google_books/books.json"
+}
